@@ -30,7 +30,7 @@ OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
 JaCoCo: `results/jacoco-start.csv`, `results/mvn-verify-start.txt`  
 PIT: `results/pit-start.txt` — `>> Generated 63 mutations Killed 17 (27%)`
 
-![JaCoCo-ийн эхний хэмжилт: мөр ба салааны хамралт](results/jacoco-start.svg)
+![JaCoCo-ийн эхний хэмжилтийн тайлангийн screenshot](results/jacoco-start.png)
 
 ## A. Амьд мутантуудын ангилал
 
@@ -63,11 +63,11 @@ PIT-ийн эхний тайлангийн SURVIVED мутантуудыг мө�
 
 ### B2 — Заагийн тестүүд
 
-90/89.99, 80/79.99, 70/69.99, 60/59.99, 0, 100 онооны зааг; GPA switch-ийн A, B, C, D, F дүн; scholarship-ийн 3.8/15, 3.4/12, 3.0 хил болон хүчинтэй оролтын 0 ба 4 GPA, 0 кредитийг шалгасан. Мөн сөрөг GPA-г хориглох тест нэмж, эхэнд амьд үлдсэн 63 мутантыг бүгдийг устгав.
+90/89.99, 80/79.99, 70/69.99, 60/59.99, 0, 100 онооны зааг; GPA switch-ийн A, B, C, D, F дүн; scholarship-ийн 3.8/15, 3.4/12, 3.0 хил болон хүчинтэй оролтын 0 ба 4 GPA, 0 кредитийг шалгасан. Мөн сөрөг GPA-г хориглох тест нэмснээр эхний хэмжилтэд амьд үлдсэн 46 мутантыг бүгдийг устгав.
 
 Эцсийн PIT тайлан `results/pit-B2.txt`-д байна: **63/63 (100%)**, no coverage 0, test strength 100%. JaCoCo-ийн эцсийн үр дүн `results/jacoco-final.csv`-д 25/25 мөр, 41/41 салаа.
 
-![PIT-ийн эцсийн хэмжилт: бүх 63 мутант устсан](results/pit-final.svg)
+![PIT-ийн эцсийн тайлангийн screenshot: 63 мутант бүгд устсан](results/pit-final.png)
 
 | Хэмжилт | PIT үр дүн | Үр дүнгийн файл |
 |---|---:|---|
