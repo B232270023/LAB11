@@ -34,13 +34,32 @@ PIT: `results/pit-start.txt` — `>> Generated 63 mutations Killed 17 (27%)`
 
 ## A. Амьд мутантуудын ангилал
 
-PIT-ийн эхний тайлангийн SURVIVED мутантуудын хүснэгт, ангилал, үндэслэлийг дараагийн commit-д оруулна.
+PIT-ийн эхний тайлангийн SURVIVED мутантуудыг мөрөөр бүлэглэв. Нэг мөрийн баганад тухайн мөр дээр тайланд гарсан бүх амьд мутацийн төрлийг жагсаасан.
+
+| Мөр | PIT-ийн амьд мутаци | Ангилал | Арга хэмжээ |
+|---:|---|---|---|
+| 20 | `changed conditional boundary` (2) | Тест дутуу | 0, 100 зөвшөөрөгдөх хил болон гаднах утгуудыг шалгах |
+| 23 | `replaced return value`; `changed conditional boundary`; `removed conditional` true/false | Тест дутуу | Яг A гаралт, 90/89.99 заагийг шалгах |
+| 24 | `removed conditional` true/false; `changed conditional boundary`; `replaced return value` | Тест дутуу | Яг B гаралт, 80/79.99 заагийг шалгах |
+| 25 | `removed conditional` true/false; `replaced return value`; `changed conditional boundary` | Тест дутуу | Яг C гаралт, 70/69.99 заагийг шалгах |
+| 26 | `removed conditional` false/true; `replaced return value`; `changed conditional boundary` | Тест дутуу | Яг D гаралт, 60/59.99 заагийг шалгах |
+| 27 | `replaced return value` | Тест дутуу | Яг F гаралтыг шалгах |
+| 36 | `Changed switch default to be first case` | Тест дутуу | GPA switch-ийн F дүнг яг шалгах |
+| 38, 40 | `Replaced double addition with subtraction` (B, D) | Тест дутуу | B ба D дүнгийн голчийг яг шалгах |
+| 44 | `replaced double return with 0.0d` | Тест дутуу | Нэг болон олон дүнгийн GPA-г яг шалгах |
+| 48 | `changed conditional boundary` (2); `removed conditional` | Тест дутуу | GPA 0, 4 болон кредит 0 хүчинтэйг шалгах |
+| 51 | `removed conditional` equality check true/false | Тест дутуу | Өндөр GPA, кредиттэй зөрчилтэй тохиолдолд 0 буцсаныг шалгах |
+| 52 | `replaced int return with 0`; `changed conditional boundary` (2); `removed conditional` true/false | Тест дутуу | 3.8/15 босго болон бүрэн тэтгэлгийн дүнг шалгах |
+| 53 | `replaced int return with 0`; `changed conditional boundary` (2); `removed conditional` true/false | Тест дутуу | 3.4/12 босго болон хэсэгчилсэн тэтгэлгийн дүнг шалгах |
+| 54 | `replaced int return with 0`; `changed conditional boundary`; `removed conditional` true/false | Тест дутуу | 3.0 босго дээр 50, доош 0 гэдгийг шалгах |
+
+Эдгээр мутаци бодит гаралт эсвэл зөвшөөрөгдөх хил дээрх зан үйлийг өөрчилдөг тул аль нь ч equivalent биш, сул assertion эсвэл дутуу заагийн тестээс амьд үлдсэн. PIT-ийн HTML тайланд нэг кодын мөрөнд хэд хэдэн мутант бичигдсэн учраас хүснэгтэд төрлөөр нь нэгтгэсэн; нийлбэр нь **46 амьд мутант**.
 
 ## B. Тестүүдийг хүчтэй болгох
 
 ### B1 — Assertion-ууд
 
-Хийх зүйл, PIT үр дүнг энэ хэсэгт нэмнэ.
+`assertNotNull` болон зөвхөн муж шалгасан `assertTrue`-ийг яг хүлээгдсэн гаралтын `assertEquals`-ээр сольж, PIT-ийг `results/pit-B1.txt` болгон дахин ажиллуулна.
 
 ### B2 — Заагийн тестүүд
 
